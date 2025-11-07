@@ -1,0 +1,7 @@
+Python libraries required for the Fertilizer Prediction API
+
+flask
+flask-cors
+pandas
+scikit-learn
+numpy

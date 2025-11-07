@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precision Ag Assistant: Fertilizer Predictor</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font and improved body style */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Lighter, clean background */
+        }
+        .card {
+            /* Deeper shadow for a professional lift */
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        /* Style for NPK group for better visual grouping */
+        .npk-group {
+            border: 1px solid #e5e7eb;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: #f9fafb;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 sm:p-8 flex justify-center items-start">
+
+    <div class="w-full max-w-5xl pt-8">
+        <!-- Header Section with Logo/Icon -->
+        <header class="text-center mb-10">
+            <div class="inline-flex items-center text-4xl font-extrabold text-blue-700">
+                <!-- Simple Leaf Icon Placeholder (using SVG for a clean look) -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-8 h-8 mr-3 text-green-500">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.118 4.752A12 12 0 0 1 15.342 3a7.5 7.5 0 0 0 1.954 13.626v1.969c.594.498 1.547 1.096 3.197 1.096h1.364c.261 0 .521-.078.752-.224v.26A7.5 7.5 0 0 1 12 21.75 8.995 8.995 0 0 1 6 18c-2.486 0-4.484-1.996-4.5-4.475V8.558c.205-.145.426-.264.664-.355a12.067 12.067 0 0 1 5.954-3.45z"/>
+                </svg>
+                Precision Ag Assistant
+            </div>
+            <p class="text-lg text-slate-500 mt-2">
+                Intelligent Fertilizer Recommendation System (API Version)
+            </p>
+        </header>
+
+        <!-- Main Prediction Card -->
+        <div class="card bg-white p-6 sm:p-12 rounded-2xl border border-slate-100">
+            <div id="loadingIndicator" class="hidden text-center text-xl font-semibold text-blue-500 mb-6">
+                Analyzing Field Data and Predicting...
+            </div>
+            
+            <form id="predictionForm" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-6">
+
+                <!-- ENVIRONMENTAL INPUTS -->
+                <div class="col-span-1">
+                    <label for="temp" class="block text-sm font-semibold text-slate-700 mb-1">Temperature (°C)</label>
+                    <input type="number" id="temp" value="28" min="0" class="w-full p-3 border border-slate-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                </div>
+                <div class="col-span-1">
+                    <label for="hum" class="block text-sm font-semibold text-slate-700 mb-1">Humidity (%)</label>
+                    <input type="number" id="hum" value="54" min="0" max="100" class="w-full p-3 border border-slate-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                </div>
+                <div class="col-span-1">
+                    <label for="moisture" class="block text-sm font-semibold text-slate-700 mb-1">Moisture (%)</label>
+                    <input type="number" id="moisture" value="46" min="0" max="100" class="w-full p-3 border border-slate-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                </div>
+                
+                <!-- CATEGORICAL INPUTS -->
+                <div class="col-span-1">
+                    <label for="soil_type" class="block text-sm font-semibold text-slate-700 mb-1">Soil Type</label>
+                    <!-- IMPORTANT: The value here (e.g., "1") is the numerical code the Python model expects. -->
+                    <select id="soil_type" class="w-full p-3 border border-slate-300 rounded-lg bg-white focus:ring-blue-500 focus:border-blue-500 appearance-none" required>
+                        <option value="4">Sandy</option>
+                        <option value="2">Loamy</option>
+                        <option value="0">Black</option>
+                        <option value="3">Red</option>
+                        <option value="1" selected>Clayey</option>
+                    </select>
+                </div>
+                
+                <div class="col-span-1 md:col-span-3 lg:col-span-4">
+                    <label for="crop_type" class="block text-sm font-semibold text-slate-700 mb-1">Crop Type</label>
+                    <!-- IMPORTANT: The value here (e.g., "6") is the numerical code the Python model expects. -->
+                    <select id="crop_type" class="w-full p-3 border border-slate-300 rounded-lg bg-white focus:ring-blue-500 focus:border-blue-500 appearance-none" required>
+                        <option value="3">Maize</option>
+                        <option value="8">Sugarcane</option>
+                        <option value="1">Cotton</option>
+                        <option value="9">Tobacco</option>
+                        <option value="6" selected>Paddy</option>
+                        <option value="0">Barley</option>
+                        <option value="10">Wheat</option>
+                        <option value="5">Millets</option>
+                        <option value="7">Oil seeds</option>
+                        <option value="9">Pulses</option>
+                        <option value="2">Ground Nuts</option>
+                    </select>
+                </div>
+
+                <!-- NPK INPUTS GROUP -->
+                <div class="col-span-1 md:col-span-3 lg:col-span-4">
+                    <h3 class="text-base font-bold text-slate-700 mt-2 mb-2">Soil Nutrient Levels (NPK)</h3>
+                    <div class="grid grid-cols-3 gap-4 npk-group">
+                        <div>
+                            <label for="nitrogen" class="block text-sm font-medium text-slate-600 mb-1">Nitrogen (N)</label>
+                            <input type="number" id="nitrogen" value="35" min="0" class="w-full p-2 border border-slate-300 rounded-lg focus:ring-green-500 focus:border-green-500" required>
+                        </div>
+                        <div>
+                            <label for="potassium" class="block text-sm font-medium text-slate-600 mb-1">Potassium (K)</label>
+                            <input type="number" id="potassium" value="0" min="0" class="w-full p-2 border border-slate-300 rounded-lg focus:ring-green-500 focus:border-green-500" required>
+                        </div>
+                        <div>
+                            <label for="phosphorous" class="block text-sm font-medium text-slate-600 mb-1">Phosphorous (P)</label>
+                            <input type="number" id="phosphorous" value="0" min="0" class="w-full p-2 border border-slate-300 rounded-lg focus:ring-green-500 focus:border-green-500" required>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <div class="col-span-1 md:col-span-3 lg:col-span-4 mt-6">
+                    <button type="submit" class="w-full py-4 px-4 bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg rounded-xl transition duration-300 focus:outline-none focus:ring-4 focus:ring-blue-500 focus:ring-opacity-50 transform hover:scale-[1.01] shadow-lg hover:shadow-xl">
+                        Get Fertilizer Recommendation
+                    </button>
+                </div>
+            </form>
+
+            <!-- RESULT DISPLAY -->
+            <div id="resultContainer" class="mt-12 pt-8 border-t border-slate-200 hidden">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4">Final Recommendation</h2>
+                <div class="p-5 sm:p-8 bg-green-50 border-l-8 border-green-500 rounded-xl flex items-center justify-between">
+                    <div>
+                        <p class="text-md font-medium text-green-700">The optimal fertilizer based on your current field data is:</p>
+                        <p id="predictionResult" class="text-4xl font-extrabold text-green-900 mt-2 tracking-wide"></p>
+                    </div>
+                    <!-- Icon for success -->
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-10 h-10 text-green-500">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15.75 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- How it Works / Mapping Guide -->
+        <div class="mt-8 p-6 bg-slate-100 rounded-xl border border-slate-200">
+            <h3 class="text-xl font-bold text-blue-700 mb-3">Model Transparency</h3>
+            <p class="text-sm text-slate-700 mb-4">
+                This system now communicates with a **Python Flask API** running the **Random Forest Classifier** for production-grade recommendations. The codes below are sent directly to the server.
+            </p>
+            <h4 class="text-md font-bold text-slate-800 mb-2">Internal Data Mapping Sent to API:</h4>
+            <pre class="text-xs bg-slate-200 p-3 rounded-md overflow-x-auto whitespace-pre-wrap">
+                <span class="font-bold">Soil Type Codes:</span> {'Sandy': 4, 'Loamy': 2, 'Black': 0, 'Red': 3, 'Clayey': 1}
+                <span class="font-bold">Crop Type Codes:</span> {'Maize': 3, 'Sugarcane': 8, 'Cotton': 1, 'Tobacco': 9, 'Paddy': 6, 'Barley': 0, 'Wheat': 10, 'Millets': 5, 'Oil seeds': 7, 'Pulses': 9, 'Ground Nuts': 2}
+            </pre>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('predictionForm');
+            const resultContainer = document.getElementById('resultContainer');
+            const predictionResult = document.getElementById('predictionResult');
+            const loadingIndicator = document.getElementById('loadingIndicator');
+
+            // === API Configuration ===
+            // This is the default address and port for the Flask server
+            const API_ENDPOINT = 'http://127.0.0.1:5000/predict'; 
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                // Show loading indicator and hide previous result
+                loadingIndicator.classList.remove('hidden');
+                resultContainer.classList.add('hidden');
+                predictionResult.textContent = '';
+
+                try {
+                    // 1. Collect all input values
+                    const inputData = {
+                        temp: document.getElementById('temp').value,
+                        hum: document.getElementById('hum').value,
+                        moisture: document.getElementById('moisture').value,
+                        // Note: The select inputs provide the numerical code directly as their value
+                        soil_code: document.getElementById('soil_type').value,
+                        crop_code: document.getElementById('crop_type').value,
+                        nitrogen: document.getElementById('nitrogen').value,
+                        potassium: document.getElementById('potassium').value,
+                        phosphorous: document.getElementById('phosphorous').value,
+                    };
+
+                    // 2. Send data to the Flask API
+                    const response = await fetch(API_ENDPOINT, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify(inputData),
+                    });
+
+                    const data = await response.json();
+
+                    // 3. Handle the response
+                    if (response.ok && data.success) {
+                        // Success: Display the fertilizer name returned by the model
+                        predictionResult.textContent = data.fertilizer_name;
+                        // Reset result container style to success
+                        const resultBox = resultContainer.querySelector('div');
+                        resultBox.classList.remove('bg-red-50', 'border-red-500');
+                        resultBox.classList.add('bg-green-50', 'border-green-500');
+                    } else {
+                        // Failure: Display the error message from the server
+                        const errorMessage = data.error || "Prediction failed due to server error.";
+                        predictionResult.textContent = `Error: ${errorMessage}`;
+                        // Change result box style to error state
+                        const resultBox = resultContainer.querySelector('div');
+                        resultBox.classList.remove('bg-green-50', 'border-green-500');
+                        resultBox.classList.add('bg-red-50', 'border-red-500');
+                        
+                    }
+                    
+                } catch (error) {
+                    // Handle network errors (e.g., server not running)
+                    predictionResult.textContent = "Network Error: Could not connect to the Flask server. Please ensure the backend is running at http://127.0.0.1:5000.";
+                    console.error("API Fetch Error:", error);
+                    // Change result box style to network error state
+                    const resultBox = resultContainer.querySelector('div');
+                    resultBox.classList.remove('bg-green-50', 'border-green-500');
+                    resultBox.classList.add('bg-red-50', 'border-red-500');
+                } finally {
+                    // 4. Update UI state regardless of success or failure
+                    resultContainer.classList.remove('hidden');
+                    loadingIndicator.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

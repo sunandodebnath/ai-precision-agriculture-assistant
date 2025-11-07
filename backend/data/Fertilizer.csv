@@ -1,0 +1,2391 @@
+Temparature,Humidity,Moisture,Soil Type,Crop Type,Nitrogen,Potassium,Phosphorous,Fertilizer Name
+26,52,38,Sandy,Maize,25,0,0,Urea
+26,52,38,Sandy,Maize,28,0,0,Urea
+25,50,40,Loamy,Sugarcane,20,5,0,DAP
+25,50,40,Loamy,Sugarcane,22,6,1,DAP
+27,55,35,Black,Cotton,18,0,10,Potash
+27,55,35,Black,Cotton,19,1,12,Potash
+24,60,45,Red,Tobacco,30,0,0,Urea
+24,60,45,Red,Tobacco,32,1,0,Urea
+28,65,50,Clayey,Paddy,10,15,10,14-35-14
+28,65,50,Clayey,Paddy,11,17,11,14-35-14
+29,70,55,Sandy,Barley,8,12,14,28-14-14
+29,70,55,Sandy,Barley,9,13,15,28-14-14
+23,48,30,Loamy,Wheat,35,0,0,Urea
+23,48,30,Loamy,Wheat,37,1,0,Urea
+26,58,42,Black,Millets,22,2,8,DAP
+26,58,42,Black,Millets,23,3,9,DAP
+25,62,48,Red,Oil seeds,15,10,5,14-35-14
+25,62,48,Red,Oil seeds,16,11,6,14-35-14
+27,54,36,Clayey,Pulses,12,18,12,28-14-14
+27,54,36,Clayey,Pulses,13,20,13,28-14-14
+28,56,40,Sandy,Ground Nuts,28,0,0,Urea
+28,56,40,Sandy,Ground Nuts,30,1,0,Urea
+24,60,45,Loamy,Maize,20,5,0,DAP
+24,60,45,Loamy,Maize,21,6,1,DAP
+29,65,50,Black,Sugarcane,16,0,15,Potash
+29,65,50,Black,Sugarcane,17,1,16,Potash
+25,50,35,Red,Cotton,32,0,0,Urea
+25,50,35,Red,Cotton,34,1,0,Urea
+26,52,38,Clayey,Tobacco,10,15,10,14-35-14
+26,52,38,Clayey,Tobacco,12,16,11,14-35-14
+30,75,60,Sandy,Paddy,8,12,14,28-14-14
+30,75,60,Sandy,Paddy,9,13,15,28-14-14
+27,55,40,Loamy,Barley,35,0,0,Urea
+27,55,40,Loamy,Barley,37,1,0,Urea
+24,50,32,Black,Wheat,20,2,8,DAP
+24,50,32,Black,Wheat,21,3,9,DAP
+28,60,45,Red,Millets,15,10,5,14-35-14
+28,60,45,Red,Millets,16,11,6,14-35-14
+29,62,48,Clayey,Oil seeds,12,18,12,28-14-14
+29,62,48,Clayey,Oil seeds,13,20,13,28-14-14
+25,54,36,Sandy,Pulses,28,0,0,Urea
+25,54,36,Sandy,Pulses,30,1,0,Urea
+26,58,42,Loamy,Ground Nuts,20,5,0,DAP
+26,58,42,Loamy,Ground Nuts,22,6,1,DAP
+27,65,50,Black,Maize,16,0,15,Potash
+27,65,50,Black,Maize,17,1,16,Potash
+24,48,30,Red,Sugarcane,32,0,0,Urea
+24,48,30,Red,Sugarcane,34,1,0,Urea
+28,50,35,Clayey,Cotton,10,15,10,14-35-14
+28,50,35,Clayey,Cotton,11,16,11,14-35-14
+29,52,38,Sandy,Tobacco,8,12,14,28-14-14
+29,52,38,Sandy,Tobacco,9,13,15,28-14-14
+23,55,40,Loamy,Paddy,35,0,0,Urea
+23,55,40,Loamy,Paddy,37,1,0,Urea
+26,60,45,Black,Barley,20,2,8,DAP
+26,60,45,Black,Barley,21,3,9,DAP
+25,62,48,Red,Wheat,15,10,5,14-35-14
+25,62,48,Red,Wheat,16,11,6,14-35-14
+27,54,36,Clayey,Millets,12,18,12,28-14-14
+27,54,36,Clayey,Millets,13,20,13,28-14-14
+28,56,40,Sandy,Oil seeds,28,0,0,Urea
+28,56,40,Sandy,Oil seeds,30,1,0,Urea
+24,60,45,Loamy,Pulses,20,5,0,DAP
+24,60,45,Loamy,Pulses,21,6,1,DAP
+29,65,50,Black,Ground Nuts,16,0,15,Potash
+29,65,50,Black,Ground Nuts,17,1,16,Potash
+25,50,35,Red,Maize,32,0,0,Urea
+25,50,35,Red,Maize,34,1,0,Urea
+26,52,38,Clayey,Sugarcane,10,15,10,14-35-14
+26,52,38,Clayey,Sugarcane,12,16,11,14-35-14
+30,75,60,Sandy,Cotton,8,12,14,28-14-14
+30,75,60,Sandy,Cotton,9,13,15,28-14-14
+27,55,40,Loamy,Tobacco,35,0,0,Urea
+27,55,40,Loamy,Tobacco,37,1,0,Urea
+24,50,32,Black,Paddy,20,2,8,DAP
+24,50,32,Black,Paddy,21,3,9,DAP
+28,60,45,Red,Barley,15,10,5,14-35-14
+28,60,45,Red,Barley,16,11,6,14-35-14
+29,62,48,Clayey,Wheat,12,18,12,28-14-14
+29,62,48,Clayey,Wheat,13,20,13,28-14-14
+25,54,36,Sandy,Millets,28,0,0,Urea
+25,54,36,Sandy,Millets,30,1,0,Urea
+26,58,42,Loamy,Oil seeds,20,5,0,DAP
+26,58,42,Loamy,Oil seeds,22,6,1,DAP
+27,65,50,Black,Pulses,16,0,15,Potash
+27,65,50,Black,Pulses,17,1,16,Potash
+24,48,30,Red,Ground Nuts,32,0,0,Urea
+24,48,30,Red,Ground Nuts,34,1,0,Urea
+28,50,35,Clayey,Maize,10,15,10,14-35-14
+28,50,35,Clayey,Maize,11,16,11,14-35-14
+29,52,38,Sandy,Sugarcane,8,12,14,28-14-14
+29,52,38,Sandy,Sugarcane,9,13,15,28-14-14
+23,55,40,Loamy,Cotton,35,0,0,Urea
+23,55,40,Loamy,Cotton,37,1,0,Urea
+26,60,45,Black,Tobacco,20,2,8,DAP
+26,60,45,Black,Tobacco,21,3,9,DAP
+25,62,48,Red,Paddy,15,10,5,14-35-14
+25,62,48,Red,Paddy,16,11,6,14-35-14
+27,54,36,Clayey,Barley,12,18,12,28-14-14
+27,54,36,Clayey,Barley,13,20,13,28-14-14
+28,56,40,Sandy,Wheat,28,0,0,Urea
+28,56,40,Sandy,Wheat,30,1,0,Urea
+24,60,45,Loamy,Millets,20,5,0,DAP
+24,60,45,Loamy,Millets,21,6,1,DAP
+29,65,50,Black,Oil seeds,16,0,15,Potash
+29,65,50,Black,Oil seeds,17,1,16,Potash
+25,50,35,Red,Pulses,32,0,0,Urea
+25,50,35,Red,Pulses,34,1,0,Urea
+26,52,38,Clayey,Ground Nuts,10,15,10,14-35-14
+26,52,38,Clayey,Ground Nuts,12,16,11,14-35-14
+30,75,60,Sandy,Maize,8,12,14,28-14-14
+30,75,60,Sandy,Maize,9,13,15,28-14-14
+27,55,40,Loamy,Sugarcane,35,0,0,Urea
+27,55,40,Loamy,Sugarcane,37,1,0,Urea
+24,50,32,Black,Cotton,20,2,8,DAP
+24,50,32,Black,Cotton,21,3,9,DAP
+28,60,45,Red,Tobacco,15,10,5,14-35-14
+28,60,45,Red,Tobacco,16,11,6,14-35-14
+29,62,48,Clayey,Paddy,12,18,12,28-14-14
+29,62,48,Clayey,Paddy,13,20,13,28-14-14
+25,54,36,Sandy,Barley,28,0,0,Urea
+25,54,36,Sandy,Barley,30,1,0,Urea
+26,58,42,Loamy,Wheat,20,5,0,DAP
+26,58,42,Loamy,Wheat,22,6,1,DAP
+27,65,50,Black,Millets,16,0,15,Potash
+27,65,50,Black,Millets,17,1,16,Potash
+24,48,30,Red,Oil seeds,32,0,0,Urea
+24,48,30,Red,Oil seeds,34,1,0,Urea
+28,50,35,Clayey,Pulses,10,15,10,14-35-14
+28,50,35,Clayey,Pulses,11,16,11,14-35-14
+29,52,38,Sandy,Ground Nuts,8,12,14,28-14-14
+29,52,38,Sandy,Ground Nuts,9,13,15,28-14-14
+23,55,40,Loamy,Maize,35,0,0,Urea
+23,55,40,Loamy,Maize,37,1,0,Urea
+26,60,45,Black,Sugarcane,20,2,8,DAP
+26,60,45,Black,Sugarcane,21,3,9,DAP
+25,62,48,Red,Cotton,15,10,5,14-35-14
+25,62,48,Red,Cotton,16,11,6,14-35-14
+27,54,36,Clayey,Tobacco,12,18,12,28-14-14
+27,54,36,Clayey,Tobacco,13,20,13,28-14-14
+28,56,40,Sandy,Paddy,28,0,0,Urea
+28,56,40,Sandy,Paddy,30,1,0,Urea
+24,60,45,Loamy,Barley,20,5,0,DAP
+24,60,45,Loamy,Barley,21,6,1,DAP
+29,65,50,Black,Wheat,16,0,15,Potash
+29,65,50,Black,Wheat,17,1,16,Potash
+25,50,35,Red,Millets,32,0,0,Urea
+25,50,35,Red,Millets,34,1,0,Urea
+26,52,38,Clayey,Oil seeds,10,15,10,14-35-14
+26,52,38,Clayey,Oil seeds,12,16,11,14-35-14
+30,75,60,Sandy,Pulses,8,12,14,28-14-14
+30,75,60,Sandy,Pulses,9,13,15,28-14-14
+27,55,40,Loamy,Ground Nuts,35,0,0,Urea
+27,55,40,Loamy,Ground Nuts,37,1,0,Urea
+24,50,32,Black,Maize,20,2,8,DAP
+24,50,32,Black,Maize,21,3,9,DAP
+28,60,45,Red,Sugarcane,15,10,5,14-35-14
+28,60,45,Red,Sugarcane,16,11,6,14-35-14
+29,62,48,Clayey,Cotton,12,18,12,28-14-14
+29,62,48,Clayey,Cotton,13,20,13,28-14-14
+25,54,36,Sandy,Tobacco,28,0,0,Urea
+25,54,36,Sandy,Tobacco,30,1,0,Urea
+26,58,42,Loamy,Paddy,20,5,0,DAP
+26,58,42,Loamy,Paddy,22,6,1,DAP
+27,65,50,Black,Barley,16,0,15,Potash
+27,65,50,Black,Barley,17,1,16,Potash
+24,48,30,Red,Wheat,32,0,0,Urea
+24,48,30,Red,Wheat,34,1,0,Urea
+28,50,35,Clayey,Millets,10,15,10,14-35-14
+28,50,35,Clayey,Millets,11,16,11,14-35-14
+29,52,38,Sandy,Oil seeds,8,12,14,28-14-14
+29,52,38,Sandy,Oil seeds,9,13,15,28-14-14
+23,55,40,Loamy,Pulses,35,0,0,Urea
+23,55,40,Loamy,Pulses,37,1,0,Urea
+26,60,45,Black,Ground Nuts,20,2,8,DAP
+26,60,45,Black,Ground Nuts,21,3,9,DAP
+25,62,48,Red,Maize,15,10,5,14-35-14
+25,62,48,Red,Maize,16,11,6,14-35-14
+27,54,36,Clayey,Sugarcane,12,18,12,28-14-14
+27,54,36,Clayey,Sugarcane,13,20,13,28-14-14
+28,56,40,Sandy,Cotton,28,0,0,Urea
+28,56,40,Sandy,Cotton,30,1,0,Urea
+24,60,45,Loamy,Tobacco,20,5,0,DAP
+24,60,45,Loamy,Tobacco,21,6,1,DAP
+29,65,50,Black,Paddy,16,0,15,Potash
+29,65,50,Black,Paddy,17,1,16,Potash
+25,50,35,Red,Barley,32,0,0,Urea
+25,50,35,Red,Barley,34,1,0,Urea
+26,52,38,Clayey,Wheat,10,15,10,14-35-14
+26,52,38,Clayey,Wheat,12,16,11,14-35-14
+30,75,60,Sandy,Millets,8,12,14,28-14-14
+30,75,60,Sandy,Millets,9,13,15,28-14-14
+27,55,40,Loamy,Oil seeds,35,0,0,Urea
+27,55,40,Loamy,Oil seeds,37,1,0,Urea
+24,50,32,Black,Pulses,20,2,8,DAP
+24,50,32,Black,Pulses,21,3,9,DAP
+28,60,45,Red,Ground Nuts,15,10,5,14-35-14
+28,60,45,Red,Ground Nuts,16,11,6,14-35-14
+29,62,48,Clayey,Maize,12,18,12,28-14-14
+29,62,48,Clayey,Maize,13,20,13,28-14-14
+25,54,36,Sandy,Sugarcane,28,0,0,Urea
+25,54,36,Sandy,Sugarcane,30,1,0,Urea
+26,58,42,Loamy,Cotton,20,5,0,DAP
+26,58,42,Loamy,Cotton,22,6,1,DAP
+27,65,50,Black,Tobacco,16,0,15,Potash
+27,65,50,Black,Tobacco,17,1,16,Potash
+24,48,30,Red,Paddy,32,0,0,Urea
+24,48,30,Red,Paddy,34,1,0,Urea
+28,50,35,Clayey,Barley,10,15,10,14-35-14
+28,50,35,Clayey,Barley,11,16,11,14-35-14
+29,52,38,Sandy,Wheat,8,12,14,28-14-14
+29,52,38,Sandy,Wheat,9,13,15,28-14-14
+23,55,40,Loamy,Millets,35,0,0,Urea
+23,55,40,Loamy,Millets,37,1,0,Urea
+26,60,45,Black,Oil seeds,20,2,8,DAP
+26,60,45,Black,Oil seeds,21,3,9,DAP
+25,62,48,Red,Pulses,15,10,5,14-35-14
+25,62,48,Red,Pulses,16,11,6,14-35-14
+27,54,36,Clayey,Ground Nuts,12,18,12,28-14-14
+27,54,36,Clayey,Ground Nuts,13,20,13,28-14-14
+28,56,40,Sandy,Maize,28,0,0,Urea
+28,56,40,Sandy,Maize,30,1,0,Urea
+24,60,45,Loamy,Sugarcane,20,5,0,DAP
+24,60,45,Loamy,Sugarcane,21,6,1,DAP
+29,65,50,Black,Cotton,16,0,15,Potash
+29,65,50,Black,Cotton,17,1,16,Potash
+25,50,35,Red,Tobacco,32,0,0,Urea
+25,50,35,Red,Tobacco,34,1,0,Urea
+26,52,38,Clayey,Paddy,10,15,10,14-35-14
+26,52,38,Clayey,Paddy,12,16,11,14-35-14
+30,75,60,Sandy,Barley,8,12,14,28-14-14
+30,75,60,Sandy,Barley,9,13,15,28-14-14
+27,55,40,Loamy,Wheat,35,0,0,Urea
+27,55,40,Loamy,Wheat,37,1,0,Urea
+24,50,32,Black,Millets,20,2,8,DAP
+24,50,32,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+22,65,50,Black,Barley,16,0,15,Potash
+22,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+25,62,48,Red,Ground Nuts,15,10,5,14-35-14
+25,62,48,Red,Ground Nuts,16,11,6,14-35-14
+27,54,36,Clayey,Maize,12,18,12,28-14-14
+27,54,36,Clayey,Maize,13,20,13,28-14-14
+28,56,40,Sandy,Sugarcane,28,0,0,Urea
+28,56,40,Sandy,Sugarcane,30,1,0,Urea
+24,60,45,Loamy,Cotton,20,5,0,DAP
+24,60,45,Loamy,Cotton,21,6,1,DAP
+29,65,50,Black,Tobacco,16,0,15,Potash
+29,65,50,Black,Tobacco,17,1,16,Potash
+25,50,35,Red,Paddy,32,0,0,Urea
+25,50,35,Red,Paddy,34,1,0,Urea
+26,52,38,Clayey,Barley,10,15,10,14-35-14
+26,52,38,Clayey,Barley,12,16,11,14-35-14
+30,75,60,Sandy,Wheat,8,12,14,28-14-14
+30,75,60,Sandy,Wheat,9,13,15,28-14-14
+27,55,40,Loamy,Millets,35,0,0,Urea
+27,55,40,Loamy,Millets,37,1,0,Urea
+24,50,32,Black,Oil seeds,20,2,8,DAP
+24,50,32,Black,Oil seeds,21,3,9,DAP
+28,60,45,Red,Pulses,15,10,5,14-35-14
+28,60,45,Red,Pulses,16,11,6,14-35-14
+29,62,48,Clayey,Ground Nuts,12,18,12,28-14-14
+29,62,48,Clayey,Ground Nuts,13,20,13,28-14-14
+25,54,36,Sandy,Maize,28,0,0,Urea
+25,54,36,Sandy,Maize,30,1,0,Urea
+26,58,42,Loamy,Sugarcane,20,5,0,DAP
+26,58,42,Loamy,Sugarcane,22,6,1,DAP
+27,65,50,Black,Cotton,16,0,15,Potash
+27,65,50,Black,Cotton,17,1,16,Potash
+24,48,30,Red,Tobacco,32,0,0,Urea
+24,48,30,Red,Tobacco,34,1,0,Urea
+28,50,35,Clayey,Paddy,10,15,10,14-35-14
+28,50,35,Clayey,Paddy,11,16,11,14-35-14
+29,52,38,Sandy,Barley,8,12,14,28-14-14
+29,52,38,Sandy,Barley,9,13,15,28-14-14
+23,55,40,Loamy,Wheat,35,0,0,Urea
+23,55,40,Loamy,Wheat,37,1,0,Urea
+26,60,45,Black,Millets,20,2,8,DAP
+26,60,45,Black,Millets,21,3,9,DAP
+25,62,48,Red,Oil seeds,15,10,5,14-35-14
+25,62,48,Red,Oil seeds,16,11,6,14-35-14
+27,54,36,Clayey,Pulses,12,18,12,28-14-14
+27,54,36,Clayey,Pulses,13,20,13,28-14-14
+28,56,40,Sandy,Ground Nuts,28,0,0,Urea
+28,56,40,Sandy,Ground Nuts,30,1,0,Urea
+24,60,45,Loamy,Maize,20,5,0,DAP
+24,60,45,Loamy,Maize,21,6,1,DAP
+29,65,50,Black,Sugarcane,16,0,15,Potash
+29,65,50,Black,Sugarcane,17,1,16,Potash
+25,50,35,Red,Cotton,32,0,0,Urea
+25,50,35,Red,Cotton,34,1,0,Urea
+26,52,38,Clayey,Tobacco,10,15,10,14-35-14
+26,52,38,Clayey,Tobacco,12,16,11,14-35-14
+30,75,60,Sandy,Paddy,8,12,14,28-14-14
+30,75,60,Sandy,Paddy,9,13,15,28-14-14
+27,55,40,Loamy,Barley,35,0,0,Urea
+27,55,40,Loamy,Barley,37,1,0,Urea
+24,50,32,Black,Wheat,20,2,8,DAP
+24,50,32,Black,Wheat,21,3,9,DAP
+28,60,45,Red,Millets,15,10,5,14-35-14
+28,60,45,Red,Millets,16,11,6,14-35-14
+29,62,48,Clayey,Oil seeds,12,18,12,28-14-14
+29,62,48,Clayey,Oil seeds,13,20,13,28-14-14
+25,54,36,Sandy,Pulses,28,0,0,Urea
+25,54,36,Sandy,Pulses,30,1,0,Urea
+26,58,42,Loamy,Ground Nuts,20,5,0,DAP
+26,58,42,Loamy,Ground Nuts,22,6,1,DAP
+27,65,50,Black,Maize,16,0,15,Potash
+27,65,50,Black,Maize,17,1,16,Potash
+24,48,30,Red,Sugarcane,32,0,0,Urea
+24,48,30,Red,Sugarcane,34,1,0,Urea
+28,50,35,Clayey,Cotton,10,15,10,14-35-14
+28,50,35,Clayey,Cotton,11,16,11,14-35-14
+29,52,38,Sandy,Tobacco,8,12,14,28-14-14
+29,52,38,Sandy,Tobacco,9,13,15,28-14-14
+23,55,40,Loamy,Paddy,35,0,0,Urea
+23,55,40,Loamy,Paddy,37,1,0,Urea
+26,60,45,Black,Barley,20,2,8,DAP
+26,60,45,Black,Barley,21,3,9,DAP
+25,62,48,Red,Wheat,15,10,5,14-35-14
+25,62,48,Red,Wheat,16,11,6,14-35-14
+27,54,36,Clayey,Millets,12,18,12,28-14-14
+27,54,36,Clayey,Millets,13,20,13,28-14-14
+28,56,40,Sandy,Oil seeds,28,0,0,Urea
+28,56,40,Sandy,Oil seeds,30,1,0,Urea
+24,60,45,Loamy,Pulses,20,5,0,DAP
+24,60,45,Loamy,Pulses,21,6,1,DAP
+29,65,50,Black,Ground Nuts,16,0,15,Potash
+29,65,50,Black,Ground Nuts,17,1,16,Potash
+25,50,35,Red,Maize,32,0,0,Urea
+25,50,35,Red,Maize,34,1,0,Urea
+26,52,38,Clayey,Sugarcane,10,15,10,14-35-14
+26,52,38,Clayey,Sugarcane,12,16,11,14-35-14
+30,75,60,Sandy,Cotton,8,12,14,28-14-14
+30,75,60,Sandy,Cotton,9,13,15,28-14-14
+27,55,40,Loamy,Tobacco,35,0,0,Urea
+27,55,40,Loamy,Tobacco,37,1,0,Urea
+24,50,32,Black,Paddy,20,2,8,DAP
+24,50,32,Black,Paddy,21,3,9,DAP
+28,60,45,Red,Barley,15,10,5,14-35-14
+28,60,45,Red,Barley,16,11,6,14-35-14
+29,62,48,Clayey,Wheat,12,18,12,28-14-14
+29,62,48,Clayey,Wheat,13,20,13,28-14-14
+25,54,36,Sandy,Millets,28,0,0,Urea
+25,54,36,Sandy,Millets,30,1,0,Urea
+26,58,42,Loamy,Oil seeds,20,5,0,DAP
+26,58,42,Loamy,Oil seeds,22,6,1,DAP
+27,65,50,Black,Pulses,16,0,15,Potash
+27,65,50,Black,Pulses,17,1,16,Potash
+24,48,30,Red,Ground Nuts,32,0,0,Urea
+24,48,30,Red,Ground Nuts,34,1,0,Urea
+28,50,35,Clayey,Maize,10,15,10,14-35-14
+28,50,35,Clayey,Maize,11,16,11,14-35-14
+29,52,38,Sandy,Sugarcane,8,12,14,28-14-14
+29,52,38,Sandy,Sugarcane,9,13,15,28-14-14
+23,55,40,Loamy,Cotton,35,0,0,Urea
+23,55,40,Loamy,Cotton,37,1,0,Urea
+26,60,45,Black,Tobacco,20,2,8,DAP
+26,60,45,Black,Tobacco,21,3,9,DAP
+25,62,48,Red,Paddy,15,10,5,14-35-14
+25,62,48,Red,Paddy,16,11,6,14-35-14
+27,54,36,Clayey,Barley,12,18,12,28-14-14
+27,54,36,Clayey,Barley,13,20,13,28-14-14
+28,56,40,Sandy,Wheat,28,0,0,Urea
+28,56,40,Sandy,Wheat,30,1,0,Urea
+24,60,45,Loamy,Millets,20,5,0,DAP
+24,60,45,Loamy,Millets,21,6,1,DAP
+29,65,50,Black,Oil seeds,16,0,15,Potash
+29,65,50,Black,Oil seeds,17,1,16,Potash
+25,50,35,Red,Pulses,32,0,0,Urea
+25,50,35,Red,Pulses,34,1,0,Urea
+26,52,38,Clayey,Ground Nuts,10,15,10,14-35-14
+26,52,38,Clayey,Ground Nuts,12,16,11,14-35-14
+30,75,60,Sandy,Maize,8,12,14,28-14-14
+30,75,60,Sandy,Maize,9,13,15,28-14-14
+27,55,40,Loamy,Sugarcane,35,0,0,Urea
+27,55,40,Loamy,Sugarcane,37,1,0,Urea
+24,50,32,Black,Cotton,20,2,8,DAP
+24,50,32,Black,Cotton,21,3,9,DAP
+28,60,45,Red,Tobacco,15,10,5,14-35-14
+28,60,45,Red,Tobacco,16,11,6,14-35-14
+29,62,48,Clayey,Paddy,12,18,12,28-14-14
+29,62,48,Clayey,Paddy,13,20,13,28-14-14
+25,54,36,Sandy,Barley,28,0,0,Urea
+25,54,36,Sandy,Barley,30,1,0,Urea
+26,58,42,Loamy,Wheat,20,5,0,DAP
+26,58,42,Loamy,Wheat,22,6,1,DAP
+27,65,50,Black,Millets,16,0,15,Potash
+27,65,50,Black,Millets,17,1,16,Potash
+24,48,30,Red,Oil seeds,32,0,0,Urea
+24,48,30,Red,Oil seeds,34,1,0,Urea
+28,50,35,Clayey,Pulses,10,15,10,14-35-14
+28,50,35,Clayey,Pulses,11,16,11,14-35-14
+29,52,38,Sandy,Ground Nuts,8,12,14,28-14-14
+29,52,38,Sandy,Ground Nuts,9,13,15,28-14-14
+23,55,40,Loamy,Maize,35,0,0,Urea
+23,55,40,Loamy,Maize,37,1,0,Urea
+26,60,45,Black,Sugarcane,20,2,8,DAP
+26,60,45,Black,Sugarcane,21,3,9,DAP
+25,62,48,Red,Cotton,15,10,5,14-35-14
+25,62,48,Red,Cotton,16,11,6,14-35-14
+27,54,36,Clayey,Tobacco,12,18,12,28-14-14
+27,54,36,Clayey,Tobacco,13,20,13,28-14-14
+28,56,40,Sandy,Paddy,28,0,0,Urea
+28,56,40,Sandy,Paddy,30,1,0,Urea
+24,60,45,Loamy,Barley,20,5,0,DAP
+24,60,45,Loamy,Barley,21,6,1,DAP
+29,65,50,Black,Wheat,16,0,15,Potash
+29,65,50,Black,Wheat,17,1,16,Potash
+25,50,35,Red,Millets,32,0,0,Urea
+25,50,35,Red,Millets,34,1,0,Urea
+26,52,38,Clayey,Oil seeds,10,15,10,14-35-14
+26,52,38,Clayey,Oil seeds,12,16,11,14-35-14
+30,75,60,Sandy,Pulses,8,12,14,28-14-14
+30,75,60,Sandy,Pulses,9,13,15,28-14-14
+27,55,40,Loamy,Ground Nuts,35,0,0,Urea
+27,55,40,Loamy,Ground Nuts,37,1,0,Urea
+24,50,32,Black,Maize,20,2,8,DAP
+24,50,32,Black,Maize,21,3,9,DAP
+28,60,45,Red,Sugarcane,15,10,5,14-35-14
+28,60,45,Red,Sugarcane,16,11,6,14-35-14
+29,62,48,Clayey,Cotton,12,18,12,28-14-14
+29,62,48,Clayey,Cotton,13,20,13,28-14-14
+25,54,36,Sandy,Tobacco,28,0,0,Urea
+25,54,36,Sandy,Tobacco,30,1,0,Urea
+26,58,42,Loamy,Paddy,20,5,0,DAP
+26,58,42,Loamy,Paddy,22,6,1,DAP
+27,65,50,Black,Barley,16,0,15,Potash
+27,65,50,Black,Barley,17,1,16,Potash
+24,48,30,Red,Wheat,32,0,0,Urea
+24,48,30,Red,Wheat,34,1,0,Urea
+28,50,35,Clayey,Millets,10,15,10,14-35-14
+28,50,35,Clayey,Millets,11,16,11,14-35-14
+29,52,38,Sandy,Oil seeds,8,12,14,28-14-14
+29,52,38,Sandy,Oil seeds,9,13,15,28-14-14
+23,55,40,Loamy,Pulses,35,0,0,Urea
+23,55,40,Loamy,Pulses,37,1,0,Urea
+26,60,45,Black,Ground Nuts,20,2,8,DAP
+26,60,45,Black,Ground Nuts,21,3,9,DAP
+25,62,48,Red,Maize,15,10,5,14-35-14
+25,62,48,Red,Maize,16,11,6,14-35-14
+27,54,36,Clayey,Sugarcane,12,18,12,28-14-14
+27,54,36,Clayey,Sugarcane,13,20,13,28-14-14
+28,56,40,Sandy,Cotton,28,0,0,Urea
+28,56,40,Sandy,Cotton,30,1,0,Urea
+24,60,45,Loamy,Tobacco,20,5,0,DAP
+24,60,45,Loamy,Tobacco,21,6,1,DAP
+29,65,50,Black,Paddy,16,0,15,Potash
+29,65,50,Black,Paddy,17,1,16,Potash
+25,50,35,Red,Barley,32,0,0,Urea
+25,50,35,Red,Barley,34,1,0,Urea
+26,52,38,Clayey,Wheat,10,15,10,14-35-14
+26,52,38,Clayey,Wheat,12,16,11,14-35-14
+30,75,60,Sandy,Millets,8,12,14,28-14-14
+30,75,60,Sandy,Millets,9,13,15,28-14-14
+27,55,40,Loamy,Oil seeds,35,0,0,Urea
+27,55,40,Loamy,Oil seeds,37,1,0,Urea
+24,50,32,Black,Pulses,20,2,8,DAP
+24,50,32,Black,Pulses,21,3,9,DAP
+28,60,45,Red,Ground Nuts,15,10,5,14-35-14
+28,60,45,Red,Ground Nuts,16,11,6,14-35-14
+29,62,48,Clayey,Maize,12,18,12,28-14-14
+29,62,48,Clayey,Maize,13,20,13,28-14-14
+25,54,36,Sandy,Sugarcane,28,0,0,Urea
+25,54,36,Sandy,Sugarcane,30,1,0,Urea
+26,58,42,Loamy,Cotton,20,5,0,DAP
+26,58,42,Loamy,Cotton,22,6,1,DAP
+27,65,50,Black,Tobacco,16,0,15,Potash
+27,65,50,Black,Tobacco,17,1,16,Potash
+24,48,30,Red,Paddy,32,0,0,Urea
+24,48,30,Red,Paddy,34,1,0,Urea
+28,50,35,Clayey,Barley,10,15,10,14-35-14
+28,50,35,Clayey,Barley,11,16,11,14-35-14
+29,52,38,Sandy,Wheat,8,12,14,28-14-14
+29,52,38,Sandy,Wheat,9,13,15,28-14-14
+23,55,40,Loamy,Millets,35,0,0,Urea
+23,55,40,Loamy,Millets,37,1,0,Urea
+26,60,45,Black,Oil seeds,20,2,8,DAP
+26,60,45,Black,Oil seeds,21,3,9,DAP
+25,62,48,Red,Pulses,15,10,5,14-35-14
+25,62,48,Red,Pulses,16,11,6,14-35-14
+27,54,36,Clayey,Ground Nuts,12,18,12,28-14-14
+27,54,36,Clayey,Ground Nuts,13,20,13,28-14-14
+28,56,40,Sandy,Maize,28,0,0,Urea
+28,56,40,Sandy,Maize,30,1,0,Urea
+24,60,45,Loamy,Sugarcane,20,5,0,DAP
+24,60,45,Loamy,Sugarcane,21,6,1,DAP
+29,65,50,Black,Cotton,16,0,15,Potash
+29,65,50,Black,Cotton,17,1,16,Potash
+25,50,35,Red,Tobacco,32,0,0,Urea
+25,50,35,Red,Tobacco,34,1,0,Urea
+26,52,38,Clayey,Paddy,10,15,10,14-35-14
+26,52,38,Clayey,Paddy,12,16,11,14-35-14
+30,75,60,Sandy,Barley,8,12,14,28-14-14
+30,75,60,Sandy,Barley,9,13,15,28-14-14
+27,55,40,Loamy,Wheat,35,0,0,Urea
+27,55,40,Loamy,Wheat,37,1,0,Urea
+24,50,32,Black,Millets,20,2,8,DAP
+24,50,32,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+25,62,48,Red,Ground Nuts,15,10,5,14-35-14
+25,62,48,Red,Ground Nuts,16,11,6,14-35-14
+27,54,36,Clayey,Maize,12,18,12,28-14-14
+27,54,36,Clayey,Maize,13,20,13,28-14-14
+28,56,40,Sandy,Sugarcane,28,0,0,Urea
+28,56,40,Sandy,Sugarcane,30,1,0,Urea
+24,60,45,Loamy,Cotton,20,5,0,DAP
+24,60,45,Loamy,Cotton,21,6,1,DAP
+29,65,50,Black,Tobacco,16,0,15,Potash
+29,65,50,Black,Tobacco,17,1,16,Potash
+25,50,35,Red,Paddy,32,0,0,Urea
+25,50,35,Red,Paddy,34,1,0,Urea
+26,52,38,Clayey,Barley,10,15,10,14-35-14
+26,52,38,Clayey,Barley,12,16,11,14-35-14
+30,75,60,Sandy,Wheat,8,12,14,28-14-14
+30,75,60,Sandy,Wheat,9,13,15,28-14-14
+27,55,40,Loamy,Millets,35,0,0,Urea
+27,55,40,Loamy,Millets,37,1,0,Urea
+24,50,32,Black,Oil seeds,20,2,8,DAP
+24,50,32,Black,Oil seeds,21,3,9,DAP
+28,60,45,Red,Pulses,15,10,5,14-35-14
+28,60,45,Red,Pulses,16,11,6,14-35-14
+29,62,48,Clayey,Ground Nuts,12,18,12,28-14-14
+29,62,48,Clayey,Ground Nuts,13,20,13,28-14-14
+25,54,36,Sandy,Maize,28,0,0,Urea
+25,54,36,Sandy,Maize,30,1,0,Urea
+26,58,42,Loamy,Sugarcane,20,5,0,DAP
+26,58,42,Loamy,Sugarcane,22,6,1,DAP
+27,65,50,Black,Cotton,16,0,15,Potash
+27,65,50,Black,Cotton,17,1,16,Potash
+24,48,30,Red,Tobacco,32,0,0,Urea
+24,48,30,Red,Tobacco,34,1,0,Urea
+28,50,35,Clayey,Paddy,10,15,10,14-35-14
+28,50,35,Clayey,Paddy,11,16,11,14-35-14
+29,52,38,Sandy,Barley,8,12,14,28-14-14
+29,52,38,Sandy,Barley,9,13,15,28-14-14
+23,55,40,Loamy,Wheat,35,0,0,Urea
+23,55,40,Loamy,Wheat,37,1,0,Urea
+26,60,45,Black,Millets,20,2,8,DAP
+26,60,45,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+25,62,48,Red,Ground Nuts,15,10,5,14-35-14
+25,62,48,Red,Ground Nuts,16,11,6,14-35-14
+27,54,36,Clayey,Maize,12,18,12,28-14-14
+27,54,36,Clayey,Maize,13,20,13,28-14-14
+28,56,40,Sandy,Sugarcane,28,0,0,Urea
+28,56,40,Sandy,Sugarcane,30,1,0,Urea
+24,60,45,Loamy,Cotton,20,5,0,DAP
+24,60,45,Loamy,Cotton,21,6,1,DAP
+29,65,50,Black,Tobacco,16,0,15,Potash
+29,65,50,Black,Tobacco,17,1,16,Potash
+25,50,35,Red,Paddy,32,0,0,Urea
+25,50,35,Red,Paddy,34,1,0,Urea
+26,52,38,Clayey,Barley,10,15,10,14-35-14
+26,52,38,Clayey,Barley,12,16,11,14-35-14
+30,75,60,Sandy,Wheat,8,12,14,28-14-14
+30,75,60,Sandy,Wheat,9,13,15,28-14-14
+27,55,40,Loamy,Millets,35,0,0,Urea
+27,55,40,Loamy,Millets,37,1,0,Urea
+24,50,32,Black,Oil seeds,20,2,8,DAP
+24,50,32,Black,Oil seeds,21,3,9,DAP
+28,60,45,Red,Pulses,15,10,5,14-35-14
+28,60,45,Red,Pulses,16,11,6,14-35-14
+29,62,48,Clayey,Ground Nuts,12,18,12,28-14-14
+29,62,48,Clayey,Ground Nuts,13,20,13,28-14-14
+25,54,36,Sandy,Maize,28,0,0,Urea
+25,54,36,Sandy,Maize,30,1,0,Urea
+26,58,42,Loamy,Sugarcane,20,5,0,DAP
+26,58,42,Loamy,Sugarcane,22,6,1,DAP
+27,65,50,Black,Cotton,16,0,15,Potash
+27,65,50,Black,Cotton,17,1,16,Potash
+24,48,30,Red,Tobacco,32,0,0,Urea
+24,48,30,Red,Tobacco,34,1,0,Urea
+28,50,35,Clayey,Paddy,10,15,10,14-35-14
+28,50,35,Clayey,Paddy,11,16,11,14-35-14
+29,52,38,Sandy,Barley,8,12,14,28-14-14
+29,52,38,Sandy,Barley,9,13,15,28-14-14
+23,55,40,Loamy,Wheat,35,0,0,Urea
+23,55,40,Loamy,Wheat,37,1,0,Urea
+26,60,45,Black,Millets,20,2,8,DAP
+26,60,45,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+25,62,48,Red,Ground Nuts,15,10,5,14-35-14
+25,62,48,Red,Ground Nuts,16,11,6,14-35-14
+27,54,36,Clayey,Maize,12,18,12,28-14-14
+27,54,36,Clayey,Maize,13,20,13,28-14-14
+28,56,40,Sandy,Sugarcane,28,0,0,Urea
+28,56,40,Sandy,Sugarcane,30,1,0,Urea
+24,60,45,Loamy,Cotton,20,5,0,DAP
+24,60,45,Loamy,Cotton,21,6,1,DAP
+29,65,50,Black,Tobacco,16,0,15,Potash
+29,65,50,Black,Tobacco,17,1,16,Potash
+25,50,35,Red,Paddy,32,0,0,Urea
+25,50,35,Red,Paddy,34,1,0,Urea
+26,52,38,Clayey,Barley,10,15,10,14-35-14
+26,52,38,Clayey,Barley,12,16,11,14-35-14
+30,75,60,Sandy,Wheat,8,12,14,28-14-14
+30,75,60,Sandy,Wheat,9,13,15,28-14-14
+27,55,40,Loamy,Millets,35,0,0,Urea
+27,55,40,Loamy,Millets,37,1,0,Urea
+24,50,32,Black,Oil seeds,20,2,8,DAP
+24,50,32,Black,Oil seeds,21,3,9,DAP
+28,60,45,Red,Pulses,15,10,5,14-35-14
+28,60,45,Red,Pulses,16,11,6,14-35-14
+29,62,48,Clayey,Ground Nuts,12,18,12,28-14-14
+29,62,48,Clayey,Ground Nuts,13,20,13,28-14-14
+25,54,36,Sandy,Maize,28,0,0,Urea
+25,54,36,Sandy,Maize,30,1,0,Urea
+26,58,42,Loamy,Sugarcane,20,5,0,DAP
+26,58,42,Loamy,Sugarcane,22,6,1,DAP
+27,65,50,Black,Cotton,16,0,15,Potash
+27,65,50,Black,Cotton,17,1,16,Potash
+24,48,30,Red,Tobacco,32,0,0,Urea
+24,48,30,Red,Tobacco,34,1,0,Urea
+28,50,35,Clayey,Paddy,10,15,10,14-35-14
+28,50,35,Clayey,Paddy,11,16,11,14-35-14
+29,52,38,Sandy,Barley,8,12,14,28-14-14
+29,52,38,Sandy,Barley,9,13,15,28-14-14
+23,55,40,Loamy,Wheat,35,0,0,Urea
+23,55,40,Loamy,Wheat,37,1,0,Urea
+26,60,45,Black,Millets,20,2,8,DAP
+26,60,45,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+25,62,48,Red,Ground Nuts,15,10,5,14-35-14
+25,62,48,Red,Ground Nuts,16,11,6,14-35-14
+27,54,36,Clayey,Maize,12,18,12,28-14-14
+27,54,36,Clayey,Maize,13,20,13,28-14-14
+28,56,40,Sandy,Sugarcane,28,0,0,Urea
+28,56,40,Sandy,Sugarcane,30,1,0,Urea
+24,60,45,Loamy,Cotton,20,5,0,DAP
+24,60,45,Loamy,Cotton,21,6,1,DAP
+29,65,50,Black,Tobacco,16,0,15,Potash
+29,65,50,Black,Tobacco,17,1,16,Potash
+25,50,35,Red,Paddy,32,0,0,Urea
+25,50,35,Red,Paddy,34,1,0,Urea
+26,52,38,Clayey,Barley,10,15,10,14-35-14
+26,52,38,Clayey,Barley,12,16,11,14-35-14
+30,75,60,Sandy,Wheat,8,12,14,28-14-14
+30,75,60,Sandy,Wheat,9,13,15,28-14-14
+27,55,40,Loamy,Millets,35,0,0,Urea
+27,55,40,Loamy,Millets,37,1,0,Urea
+24,50,32,Black,Oil seeds,20,2,8,DAP
+24,50,32,Black,Oil seeds,21,3,9,DAP
+28,60,45,Red,Pulses,15,10,5,14-35-14
+28,60,45,Red,Pulses,16,11,6,14-35-14
+29,62,48,Clayey,Ground Nuts,12,18,12,28-14-14
+29,62,48,Clayey,Ground Nuts,13,20,13,28-14-14
+25,54,36,Sandy,Maize,28,0,0,Urea
+25,54,36,Sandy,Maize,30,1,0,Urea
+26,58,42,Loamy,Sugarcane,20,5,0,DAP
+26,58,42,Loamy,Sugarcane,22,6,1,DAP
+27,65,50,Black,Cotton,16,0,15,Potash
+27,65,50,Black,Cotton,17,1,16,Potash
+24,48,30,Red,Tobacco,32,0,0,Urea
+24,48,30,Red,Tobacco,34,1,0,Urea
+28,50,35,Clayey,Paddy,10,15,10,14-35-14
+28,50,35,Clayey,Paddy,11,16,11,14-35-14
+29,52,38,Sandy,Barley,8,12,14,28-14-14
+29,52,38,Sandy,Barley,9,13,15,28-14-14
+23,55,40,Loamy,Wheat,35,0,0,Urea
+23,55,40,Loamy,Wheat,37,1,0,Urea
+26,60,45,Black,Millets,20,2,8,DAP
+26,60,45,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-15
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-15
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+28,60,45,Red,Ground Nuts,15,10,5,14-35-14
+28,60,45,Red,Ground Nuts,16,11,6,14-35-14
+29,62,48,Clayey,Maize,12,18,12,28-14-14
+29,62,48,Clayey,Maize,13,20,13,28-14-14
+25,54,36,Sandy,Sugarcane,28,0,0,Urea
+25,54,36,Sandy,Sugarcane,30,1,0,Urea
+26,58,42,Loamy,Cotton,20,5,0,DAP
+26,58,42,Loamy,Cotton,22,6,1,DAP
+27,65,50,Black,Tobacco,16,0,15,Potash
+27,65,50,Black,Tobacco,17,1,16,Potash
+24,48,30,Red,Paddy,32,0,0,Urea
+24,48,30,Red,Paddy,34,1,0,Urea
+28,50,35,Clayey,Barley,10,15,10,14-35-14
+28,50,35,Clayey,Barley,11,16,11,14-35-14
+29,52,38,Sandy,Wheat,8,12,14,28-14-14
+29,52,38,Sandy,Wheat,9,13,15,28-14-14
+23,55,40,Loamy,Millets,35,0,0,Urea
+23,55,40,Loamy,Millets,37,1,0,Urea
+26,60,45,Black,Oil seeds,20,2,8,DAP
+26,60,45,Black,Oil seeds,21,3,9,DAP
+25,62,48,Red,Pulses,15,10,5,14-35-14
+25,62,48,Red,Pulses,16,11,6,14-35-14
+27,54,36,Clayey,Ground Nuts,12,18,12,28-14-14
+27,54,36,Clayey,Ground Nuts,13,20,13,28-14-14
+28,56,40,Sandy,Maize,28,0,0,Urea
+28,56,40,Sandy,Maize,30,1,0,Urea
+24,60,45,Loamy,Sugarcane,20,5,0,DAP
+24,60,45,Loamy,Sugarcane,21,6,1,DAP
+29,65,50,Black,Cotton,16,0,15,Potash
+29,65,50,Black,Cotton,17,1,16,Potash
+25,50,35,Red,Tobacco,32,0,0,Urea
+25,50,35,Red,Tobacco,34,1,0,Urea
+26,52,38,Clayey,Paddy,10,15,10,14-35-14
+26,52,38,Clayey,Paddy,12,16,11,14-35-14
+30,75,60,Sandy,Barley,8,12,14,28-14-14
+30,75,60,Sandy,Barley,9,13,15,28-14-14
+27,55,40,Loamy,Wheat,35,0,0,Urea
+27,55,40,Loamy,Wheat,37,1,0,Urea
+24,50,32,Black,Millets,20,2,8,DAP
+24,50,32,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+28,60,45,Red,Ground Nuts,15,10,5,14-35-14
+28,60,45,Red,Ground Nuts,16,11,6,14-35-14
+29,62,48,Clayey,Maize,12,18,12,28-14-14
+29,62,48,Clayey,Maize,13,20,13,28-14-14
+25,54,36,Sandy,Sugarcane,28,0,0,Urea
+25,54,36,Sandy,Sugarcane,30,1,0,Urea
+26,58,42,Loamy,Cotton,20,5,0,DAP
+26,58,42,Loamy,Cotton,22,6,1,DAP
+27,65,50,Black,Tobacco,16,0,15,Potash
+27,65,50,Black,Tobacco,17,1,16,Potash
+24,48,30,Red,Paddy,32,0,0,Urea
+24,48,30,Red,Paddy,34,1,0,Urea
+28,50,35,Clayey,Barley,10,15,10,14-35-14
+28,50,35,Clayey,Barley,11,16,11,14-35-14
+29,52,38,Sandy,Wheat,8,12,14,28-14-14
+29,52,38,Sandy,Wheat,9,13,15,28-14-14
+23,55,40,Loamy,Millets,35,0,0,Urea
+23,55,40,Loamy,Millets,37,1,0,Urea
+26,60,45,Black,Oil seeds,20,2,8,DAP
+26,60,45,Black,Oil seeds,21,3,9,DAP
+25,62,48,Red,Pulses,15,10,5,14-35-14
+25,62,48,Red,Pulses,16,11,6,14-35-14
+27,54,36,Clayey,Ground Nuts,12,18,12,28-14-14
+27,54,36,Clayey,Ground Nuts,13,20,13,28-14-14
+28,56,40,Sandy,Maize,28,0,0,Urea
+28,56,40,Sandy,Maize,30,1,0,Urea
+24,60,45,Loamy,Sugarcane,20,5,0,DAP
+24,60,45,Loamy,Sugarcane,21,6,1,DAP
+29,65,50,Black,Cotton,16,0,15,Potash
+29,65,50,Black,Cotton,17,1,16,Potash
+25,50,35,Red,Tobacco,32,0,0,Urea
+25,50,35,Red,Tobacco,34,1,0,Urea
+26,52,38,Clayey,Paddy,10,15,10,14-35-14
+26,52,38,Clayey,Paddy,12,16,11,14-35-14
+30,75,60,Sandy,Barley,8,12,14,28-14-14
+30,75,60,Sandy,Barley,9,13,15,28-14-14
+27,55,40,Loamy,Wheat,35,0,0,Urea
+27,55,40,Loamy,Wheat,37,1,0,Urea
+24,50,32,Black,Millets,20,2,8,DAP
+24,50,32,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-35-14
+29,52,38,Sandy,Millets,8,12,14,28-14-14
+29,52,38,Sandy,Millets,9,13,15,28-14-14
+23,55,40,Loamy,Oil seeds,35,0,0,Urea
+23,55,40,Loamy,Oil seeds,37,1,0,Urea
+26,60,45,Black,Pulses,20,2,8,DAP
+26,60,45,Black,Pulses,21,3,9,DAP
+28,60,45,Red,Ground Nuts,15,10,5,14-35-14
+28,60,45,Red,Ground Nuts,16,11,6,14-35-14
+29,62,48,Clayey,Maize,12,18,12,28-14-14
+29,62,48,Clayey,Maize,13,20,13,28-14-14
+25,54,36,Sandy,Sugarcane,28,0,0,Urea
+25,54,36,Sandy,Sugarcane,30,1,0,Urea
+26,58,42,Loamy,Cotton,20,5,0,DAP
+26,58,42,Loamy,Cotton,22,6,1,DAP
+27,65,50,Black,Tobacco,16,0,15,Potash
+27,65,50,Black,Tobacco,17,1,16,Potash
+24,48,30,Red,Paddy,32,0,0,Urea
+24,48,30,Red,Paddy,34,1,0,Urea
+28,50,35,Clayey,Barley,10,15,10,14-35-14
+28,50,35,Clayey,Barley,11,16,11,14-35-14
+29,52,38,Sandy,Wheat,8,12,14,28-14-14
+29,52,38,Sandy,Wheat,9,13,15,28-14-14
+23,55,40,Loamy,Millets,35,0,0,Urea
+23,55,40,Loamy,Millets,37,1,0,Urea
+26,60,45,Black,Oil seeds,20,2,8,DAP
+26,60,45,Black,Oil seeds,21,3,9,DAP
+25,62,48,Red,Pulses,15,10,5,14-35-14
+25,62,48,Red,Pulses,16,11,6,14-35-14
+27,54,36,Clayey,Ground Nuts,12,18,12,28-14-14
+27,54,36,Clayey,Ground Nuts,13,20,13,28-14-14
+28,56,40,Sandy,Maize,28,0,0,Urea
+28,56,40,Sandy,Maize,30,1,0,Urea
+24,60,45,Loamy,Sugarcane,20,5,0,DAP
+24,60,45,Loamy,Sugarcane,21,6,1,DAP
+29,65,50,Black,Cotton,16,0,15,Potash
+29,65,50,Black,Cotton,17,1,16,Potash
+25,50,35,Red,Tobacco,32,0,0,Urea
+25,50,35,Red,Tobacco,34,1,0,Urea
+26,52,38,Clayey,Paddy,10,15,10,14-35-14
+26,52,38,Clayey,Paddy,12,16,11,14-35-14
+30,75,60,Sandy,Barley,8,12,14,28-14-14
+30,75,60,Sandy,Barley,9,13,15,28-14-14
+27,55,40,Loamy,Wheat,35,0,0,Urea
+27,55,40,Loamy,Wheat,37,1,0,Urea
+24,50,32,Black,Millets,20,2,8,DAP
+24,50,32,Black,Millets,21,3,9,DAP
+28,60,45,Red,Oil seeds,15,10,5,14-35-14
+28,60,45,Red,Oil seeds,16,11,6,14-35-14
+29,62,48,Clayey,Pulses,12,18,12,28-14-14
+29,62,48,Clayey,Pulses,13,20,13,28-14-14
+25,54,36,Sandy,Ground Nuts,28,0,0,Urea
+25,54,36,Sandy,Ground Nuts,30,1,0,Urea
+26,58,42,Loamy,Maize,20,5,0,DAP
+26,58,42,Loamy,Maize,22,6,1,DAP
+27,65,50,Black,Sugarcane,16,0,15,Potash
+27,65,50,Black,Sugarcane,17,1,16,Potash
+24,48,30,Red,Cotton,32,0,0,Urea
+24,48,30,Red,Cotton,34,1,0,Urea
+28,50,35,Clayey,Tobacco,10,15,10,14-35-14
+28,50,35,Clayey,Tobacco,11,16,11,14-35-14
+29,52,38,Sandy,Paddy,8,12,14,28-14-14
+29,52,38,Sandy,Paddy,9,13,15,28-14-14
+23,55,40,Loamy,Barley,35,0,0,Urea
+23,55,40,Loamy,Barley,37,1,0,Urea
+26,60,45,Black,Wheat,20,2,8,DAP
+26,60,45,Black,Wheat,21,3,9,DAP
+25,62,48,Red,Millets,15,10,5,14-35-14
+25,62,48,Red,Millets,16,11,6,14-35-14
+27,54,36,Clayey,Oil seeds,12,18,12,28-14-14
+27,54,36,Clayey,Oil seeds,13,20,13,28-14-14
+28,56,40,Sandy,Pulses,28,0,0,Urea
+28,56,40,Sandy,Pulses,30,1,0,Urea
+24,60,45,Loamy,Ground Nuts,20,5,0,DAP
+24,60,45,Loamy,Ground Nuts,21,6,1,DAP
+29,65,50,Black,Maize,16,0,15,Potash
+29,65,50,Black,Maize,17,1,16,Potash
+25,50,35,Red,Sugarcane,32,0,0,Urea
+25,50,35,Red,Sugarcane,34,1,0,Urea
+26,52,38,Clayey,Cotton,10,15,10,14-35-14
+26,52,38,Clayey,Cotton,12,16,11,14-35-14
+30,75,60,Sandy,Tobacco,8,12,14,28-14-14
+30,75,60,Sandy,Tobacco,9,13,15,28-14-14
+27,55,40,Loamy,Paddy,35,0,0,Urea
+27,55,40,Loamy,Paddy,37,1,0,Urea
+24,50,32,Black,Barley,20,2,8,DAP
+24,50,32,Black,Barley,21,3,9,DAP
+28,60,45,Red,Wheat,15,10,5,14-35-14
+28,60,45,Red,Wheat,16,11,6,14-35-14
+29,62,48,Clayey,Millets,12,18,12,28-14-14
+29,62,48,Clayey,Millets,13,20,13,28-14-14
+25,54,36,Sandy,Oil seeds,28,0,0,Urea
+25,54,36,Sandy,Oil seeds,30,1,0,Urea
+26,58,42,Loamy,Pulses,20,5,0,DAP
+26,58,42,Loamy,Pulses,22,6,1,DAP
+27,65,50,Black,Ground Nuts,16,0,15,Potash
+27,65,50,Black,Ground Nuts,17,1,16,Potash
+24,48,30,Red,Maize,32,0,0,Urea
+24,48,30,Red,Maize,34,1,0,Urea
+28,50,35,Clayey,Sugarcane,10,15,10,14-35-14
+28,50,35,Clayey,Sugarcane,11,16,11,14-35-14
+29,52,38,Sandy,Cotton,8,12,14,28-14-14
+29,52,38,Sandy,Cotton,9,13,15,28-14-14
+23,55,40,Loamy,Tobacco,35,0,0,Urea
+23,55,40,Loamy,Tobacco,37,1,0,Urea
+26,60,45,Black,Paddy,20,2,8,DAP
+26,60,45,Black,Paddy,21,3,9,DAP
+25,62,48,Red,Barley,15,10,5,14-35-14
+25,62,48,Red,Barley,16,11,6,14-35-14
+27,54,36,Clayey,Wheat,12,18,12,28-14-14
+27,54,36,Clayey,Wheat,13,20,13,28-14-14
+28,56,40,Sandy,Millets,28,0,0,Urea
+28,56,40,Sandy,Millets,30,1,0,Urea
+24,60,45,Loamy,Oil seeds,20,5,0,DAP
+24,60,45,Loamy,Oil seeds,21,6,1,DAP
+29,65,50,Black,Pulses,16,0,15,Potash
+29,65,50,Black,Pulses,17,1,16,Potash
+25,50,35,Red,Ground Nuts,32,0,0,Urea
+25,50,35,Red,Ground Nuts,34,1,0,Urea
+26,52,38,Clayey,Maize,10,15,10,14-35-14
+26,52,38,Clayey,Maize,12,16,11,14-35-14
+30,75,60,Sandy,Sugarcane,8,12,14,28-14-14
+30,75,60,Sandy,Sugarcane,9,13,15,28-14-14
+27,55,40,Loamy,Cotton,35,0,0,Urea
+27,55,40,Loamy,Cotton,37,1,0,Urea
+24,50,32,Black,Tobacco,20,2,8,DAP
+24,50,32,Black,Tobacco,21,3,9,DAP
+28,60,45,Red,Paddy,15,10,5,14-35-14
+28,60,45,Red,Paddy,16,11,6,14-35-14
+29,62,48,Clayey,Barley,12,18,12,28-14-14
+29,62,48,Clayey,Barley,13,20,13,28-14-14
+25,54,36,Sandy,Wheat,28,0,0,Urea
+25,54,36,Sandy,Wheat,30,1,0,Urea
+26,58,42,Loamy,Millets,20,5,0,DAP
+26,58,42,Loamy,Millets,22,6,1,DAP
+27,65,50,Black,Oil seeds,16,0,15,Potash
+27,65,50,Black,Oil seeds,17,1,16,Potash
+24,48,30,Red,Pulses,32,0,0,Urea
+24,48,30,Red,Pulses,34,1,0,Urea
+28,50,35,Clayey,Ground Nuts,10,15,10,14-35-14
+28,50,35,Clayey,Ground Nuts,11,16,11,14-35-14
+29,52,38,Sandy,Maize,8,12,14,28-14-14
+29,52,38,Sandy,Maize,9,13,15,28-14-14
+23,55,40,Loamy,Sugarcane,35,0,0,Urea
+23,55,40,Loamy,Sugarcane,37,1,0,Urea
+26,60,45,Black,Cotton,20,2,8,DAP
+26,60,45,Black,Cotton,21,3,9,DAP
+25,62,48,Red,Tobacco,15,10,5,14-35-14
+25,62,48,Red,Tobacco,16,11,6,14-35-14
+27,54,36,Clayey,Paddy,12,18,12,28-14-14
+27,54,36,Clayey,Paddy,13,20,13,28-14-14
+28,56,40,Sandy,Barley,28,0,0,Urea
+28,56,40,Sandy,Barley,30,1,0,Urea
+24,60,45,Loamy,Wheat,20,5,0,DAP
+24,60,45,Loamy,Wheat,21,6,1,DAP
+29,65,50,Black,Millets,16,0,15,Potash
+29,65,50,Black,Millets,17,1,16,Potash
+25,50,35,Red,Oil seeds,32,0,0,Urea
+25,50,35,Red,Oil seeds,34,1,0,Urea
+26,52,38,Clayey,Pulses,10,15,10,14-35-14
+26,52,38,Clayey,Pulses,12,16,11,14-35-14
+30,75,60,Sandy,Ground Nuts,8,12,14,28-14-14
+30,75,60,Sandy,Ground Nuts,9,13,15,28-14-14
+27,55,40,Loamy,Maize,35,0,0,Urea
+27,55,40,Loamy,Maize,37,1,0,Urea
+24,50,32,Black,Sugarcane,20,2,8,DAP
+24,50,32,Black,Sugarcane,21,3,9,DAP
+28,60,45,Red,Cotton,15,10,5,14-35-14
+28,60,45,Red,Cotton,16,11,6,14-35-14
+29,62,48,Clayey,Tobacco,12,18,12,28-14-14
+29,62,48,Clayey,Tobacco,13,20,13,28-14-14
+25,54,36,Sandy,Paddy,28,0,0,Urea
+25,54,36,Sandy,Paddy,30,1,0,Urea
+26,58,42,Loamy,Barley,20,5,0,DAP
+26,58,42,Loamy,Barley,22,6,1,DAP
+27,65,50,Black,Wheat,16,0,15,Potash
+27,65,50,Black,Wheat,17,1,16,Potash
+24,48,30,Red,Millets,32,0,0,Urea
+24,48,30,Red,Millets,34,1,0,Urea
+28,50,35,Clayey,Oil seeds,10,15,10,14-35-14
+28,50,35,Clayey,Oil seeds,11,16,11,14-35-14
+29,52,38,Sandy,Pulses,8,12,14,28-14-14
+29,52,38,Sandy,Pulses,9,13,15,28-14-14
+23,55,40,Loamy,Ground Nuts,35,0,0,Urea
+23,55,40,Loamy,Ground Nuts,37,1,0,Urea
+26,60,45,Black,Maize,20,2,8,DAP
+26,60,45,Black,Maize,21,3,9,DAP
+25,62,48,Red,Sugarcane,15,10,5,14-35-14
+25,62,48,Red,Sugarcane,16,11,6,14-35-14
+27,54,36,Clayey,Cotton,12,18,12,28-14-14
+27,54,36,Clayey,Cotton,13,20,13,28-14-14
+28,56,40,Sandy,Tobacco,28,0,0,Urea
+28,56,40,Sandy,Tobacco,30,1,0,Urea
+24,60,45,Loamy,Paddy,20,5,0,DAP
+24,60,45,Loamy,Paddy,21,6,1,DAP
+29,65,50,Black,Barley,16,0,15,Potash
+29,65,50,Black,Barley,17,1,16,Potash
+25,50,35,Red,Wheat,32,0,0,Urea
+25,50,35,Red,Wheat,34,1,0,Urea
+26,52,38,Clayey,Millets,10,15,10,14-35-14
+26,52,38,Clayey,Millets,12,16,11,14-35-14
+30,75,60,Sandy,Oil seeds,8,12,14,28-14-14
+30,75,60,Sandy,Oil seeds,9,13,15,28-14-14
+27,55,40,Loamy,Pulses,35,0,0,Urea
+27,55,40,Loamy,Pulses,37,1,0,Urea
+24,50,32,Black,Ground Nuts,20,2,8,DAP
+24,50,32,Black,Ground Nuts,21,3,9,DAP
+28,60,45,Red,Maize,15,10,5,14-35-14
+28,60,45,Red,Maize,16,11,6,14-35-14
+29,62,48,Clayey,Sugarcane,12,18,12,28-14-14
+29,62,48,Clayey,Sugarcane,13,20,13,28-14-14
+25,54,36,Sandy,Cotton,28,0,0,Urea
+25,54,36,Sandy,Cotton,30,1,0,Urea
+26,58,42,Loamy,Tobacco,20,5,0,DAP
+26,58,42,Loamy,Tobacco,22,6,1,DAP
+27,65,50,Black,Paddy,16,0,15,Potash
+27,65,50,Black,Paddy,17,1,16,Potash
+24,48,30,Red,Barley,32,0,0,Urea
+24,48,30,Red,Barley,34,1,0,Urea
+28,50,35,Clayey,Wheat,10,15,10,14-35-14
+28,50,35,Clayey,Wheat,11,16,11,14-
